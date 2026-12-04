@@ -30,6 +30,13 @@
  ],
  "noticias": [
   {
+   "titulo": "Arándanos en Sudamérica: Perú lidera, Chile se reconvierte y Colombia gana terreno",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVlNVT3YwTjZSYS1OVjhwVkZWVGNNbGxoLXZ1dXdNZUhicWJoNDNURkp4clZDTmdydUtlR2pqMjFPSEt3bU5Ta3R5M2FvRTBuM0dJMGlRcHpLcG52aTRXNzBWc3NBT054Z3RNNS1QbGhPV0NzUU5zM0pxVUlhbm4yVEE3ZFR2NUx2cDIyb0YwcWFQNnZwbXZTUC1PWkJHQzdNUHpHcXlnUi1ZQmlsSER2VVZyMGp3dFpuamR2UllHUQ?oc=5",
+   "fuente": "AgroLatam",
+   "fecha": "2026-12-04T13:50:58.000Z",
+   "tema": "arandano"
+  },
+  {
    "titulo": "Planta en Gran Canaria transforma excrementos de gallina en fertilizante para el campo",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS3VmT0hVa28xN1NQSzFkTEZ6SzZCZEdlbWNRdnpBTVVxME5fQXY3SmRqNEdhS3FsWkhUQWNIQVZDX2VQX2pmWXZvS182T1JNZ0FGUDJSQmZRMURKSDBSVnRuWmcyX1lxeWdQMU5qSlkzbTB4ZmJNdVlEQmdXU2ppWEFZQVlfYnloY0tVRWhna1BZM0FSaUZ3YjZObWJTcWFoSDByMDBXY0FxLXRuTDV2bkk0OGc5OVRpTDF5RTllOWFqU2wxMFYyVm5hYThvd9IBzwFBVV95cUxNd19oS196ckpoNHFBby14UGdMZFcyVlFqQi1WNExrMjFxVm9Lc0IzYTZKbTBtOVZsdDA0aHhhbkJwMHZDOGY0bWdobnhwOGJKaERMdktUOTM0Y3NJRi13Q1BUM2h2VG9wWWJ2emxRZ0VibjZNWENMVEZaSGFBVVZtZFQ5S3RvakxjNlNuanZOcXhSWG5LNUw0NXNVRTlTWE5xM3lmd09xdkFHZmwyRl9LQ1Q1N00wVmNYYXJVYXdBWTNHakZOU3pNX0o2REJaUzA?oc=5",
    "fuente": "LaRepublica.co",
@@ -380,13 +387,6 @@
    "tema": "arandano"
   },
   {
-   "titulo": "Colombia produce 12.000 toneladas de arándanos en 2025, pero el 95% se queda en el país | El Colombiano",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdUZCTFdMVnpscFFTUV92c29ncEM4UC0yWlFCS21fRXNlajZyaTRFcnd3OVVwTGhwaldJVjZpNFA1SEhBa2NoUWh1Y3RRYlVpTkpaSmVRVUppSEZTczlMLTFiTV9WTjVoMVo4VVN2ZGJ1ZjczcjFDVjRwLWQ2czdvcU1HYjV0WDQ3d1Nvekk0NUlFa2JwaHEycXhMSERSZFoyRVBmd2ZNWHRMSWfSAbABQVVfeXFMTjFpVFJnQXdWOFpKVXJ2OVJRYXpRNnpNb0lndVlEZVJjcnhhUFZlMmhpZlVuT3JsWWxhNGFpVFpLOUNGZHNURVV4U0ttV2FNUkp6b3BiRDNDUUNBanNhRW9yTVZsYndXbUdtT0V6VFNGaWdUXzJIM19mRGYxX0RELVF4bGF5SkkzZ2VFemlLdjg1ejVhVC16amh0TEVQVW85R1lVVkpsOWJCWTBVMXpGLVY?oc=5",
-   "fuente": "El Colombiano",
-   "fecha": "2026-05-12T07:00:00.000Z",
-   "tema": "arandano"
-  },
-  {
    "titulo": "Arándano colombiano entra en fase de expansión y apuesta exportadora",
    "link": "https://www.portalfruticola.com/noticias/2026/04/21/arandano-colombia-2026/",
    "fuente": "Portal Frutícola",
@@ -485,5 +485,5 @@
    "tema": "miller"
   }
  ],
- "actualizado": "2026-12-04T08:45:21.986Z"
+ "actualizado": "2026-12-04T17:39:22.254Z"
 }
