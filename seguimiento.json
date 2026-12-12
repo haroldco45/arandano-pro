@@ -30,6 +30,20 @@
  ],
  "noticias": [
   {
+   "titulo": "Perú, Chile y Colombia reconfiguran el mapa del arándano sudamericano",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUFZJc3BwdG9mM216RnZYTlJ1Tl85YjM1bEtnb09fRXFKdk5RQ0NlQTdJUlZtWm5SdkcwZUtXVzUyUnR5Zkg3NzJ5RTJnU21RNTJ0d21hV1VDekZVTmFhOW9lM0I3ZTZyWnlscW9QbDFlTlFNMFpMZnNFTWpnZ2tkQWdHOVA0U0t0eXRjZG0zSzZfUUE3ZWVhcmtKTVRXTDZiZWpFUnNLQ0FadEl0YmQwUy1CMnRpeUU4?oc=5",
+   "fuente": "FreshPlaza",
+   "fecha": "2026-12-11T14:49:00.000Z",
+   "tema": "arandano"
+  },
+  {
+   "titulo": "Muere Frank Miller, el genio del cómic oscuro que reinventó 'Batman' y creó 'Sin City' y '300'",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3hMWnBrZThydlctNmlSSlNMbzFnRmxITS03NWFRbW1ZazY1MFkyVTUyVVdRNlBNU0owSllWdk40SmlXcjZSUmNDYXAwalU1cTZqbmIyWVJsODhHVWJ2bE1maWtINktBUzhKRFBRSV9XMnJ0aGxncDQzX1NnU1BISld6VExacFoyYkJQN3lyWG5JN0dmYVdoWtIBngFBVV95cUxOSThETXZfemcycTJRR0lqTUpXSVNGUWw2TGROZ2hETHVfeWZaVFVtUEFIUlZQS1phZjdDNUN0aGdNWlFXdUdkZmRIaUlESy1ocXNtTHdibGk0RnJlOXZkaXBHRjYwR3o3YVhVd0JuRFBlYnJFLUtCODB6MWNfRXBscmpNVFA2QzRWaVVJQlpNMkU4cVFud2UtYk1yWi1pZw?oc=5",
+   "fuente": "Diario de Ibiza",
+   "fecha": "2026-12-08T17:08:19.000Z",
+   "tema": "miller"
+  },
+  {
    "titulo": "Cundinamarca: Empresa de Cundinamarca recibe reconocimiento por innovación avícola en el Foro Nacional del Agro",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfV1UzVDdYLTVlQjBIYm1JQjduMGFOUllUOTRTa2QyQWVxU3BXTEFTeGJ0UVFpZGRidlFjX21qS3YzZjZwZ0MyOVA4bk42cGlhX1JULTduTy0xdEl5dm53SWpSRGdaVklKY0lpc2s0bXFMUQ?oc=5",
    "fuente": "Noticias Día a Día",
@@ -387,13 +401,6 @@
    "tema": "arandano"
   },
   {
-   "titulo": "El arándano rojo conquista el mercado colombiano con fuerza inusitada",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeGtKM2VYMDBaVWhuWnFTLUJZdWQ2Yk8xM2NaZDFlUno5SGg1UkJzd3BJTC1kYU4yTV9Tcng4RGd3OEhuVlpNUzN2Zy1WMjZ6akZZZWVLRk5ucmNOVW9iaklvbkZoNURzV1VhNmhoM0RCbzZhazZxNkVBVVE3T2pVUS1qU1B5aWY1RXJsOFFOdkdQWkVPekRPRVVETXJ6aW5FOTd2elBJRWhfU0lNbjk2a09CUTlTX3NaaFNLNXhVaFVvdDdPZVR3OF9HV1ZHbFE?oc=5",
-   "fuente": "FoodNewsLatam.com",
-   "fecha": "2026-05-13T07:00:00.000Z",
-   "tema": "arandano"
-  },
-  {
    "titulo": "Arándano colombiano entra en fase de expansión y apuesta exportadora",
    "link": "https://www.portalfruticola.com/noticias/2026/04/21/arandano-colombia-2026/",
    "fuente": "Portal Frutícola",
@@ -476,14 +483,7 @@
    "fuente": "El Universo",
    "fecha": "2025-01-20T08:00:00.000Z",
    "tema": "miller"
-  },
-  {
-   "titulo": "La \"revolución azul\" que llegó a Colombia",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQVppdUlXS3RyOWs0TWJ6X0lBd3ZEQ0dNRGt4Y0lsSzNiTDI1Z05EZ1dIWWJJbFNMXzFlNE5XUXNEM2hXbXF1MWZOUFkwdVE5aXllVkk5ZWpCUDQ5VlZZbUVRRzhmQTBVZXZhQ1h5dW5xMklGRFFMbVNGV2YxR1ctMGdmd1ZSSHQ5RWhPWUw0R1RSbU96RGNn?oc=5",
-   "fuente": "Portal Frutícola",
-   "fecha": "2024-08-13T07:00:00.000Z",
-   "tema": "miller"
   }
  ],
- "actualizado": "2026-12-11T08:37:01.047Z"
+ "actualizado": "2026-12-12T02:03:54.828Z"
 }
