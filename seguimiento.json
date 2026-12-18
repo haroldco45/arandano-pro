@@ -30,6 +30,13 @@
  ],
  "noticias": [
   {
+   "titulo": "En 7 años, la producción de arándano en Colombia pasó de 934 a 6,031 toneladas",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOemlIVVhtOUxqbnlSQk5uTUpBcW9tRWk2M01pMEhqLVlRZEU1NlJCQ0RPa044bURaVWlwMkJ3S1M0dGFONDktNG01TVJ5N3ZyR1hJdks2T19mVUJxUE5QNjhod1VuVmg4WjhYdTB5M1NFd1lpNlgxRlU0VENxd0VwakwtUVFUM0dtdzk0b3pMbmZBUXhvVzdpT1VmZVlYSmRxSnByQ0RBbFF4X3htbWJTNVp0Wk1lcjVRZW5hY2kyY3VPRDdSUHVtVlBncEl3M1A0UmFsTHV0WUNpUQ?oc=5",
+   "fuente": "Fluctuante",
+   "fecha": "2026-12-18T13:24:59.000Z",
+   "tema": "arandano"
+  },
+  {
    "titulo": "Distinto Cacao & Coffee cultiva en San José de Pare y exporta a Suiza y España",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORnZ2WE9lNmdkSHFLM2haVVF4TExlUWVjeDY3TWQ3RTFsOFhIRUNkTFZwWUQyUm5BT0tCdzhMSmNvQmN5SzR3bHF6d29IWUpzMEdlOXA0ejNWVnVJWWlfSHhpRktTUHpHUENxNWhFMVdIMTFXbk1GQVFVRXVtR2NyaFJEZnNNQkdONWl3ekFQR2FNV0NFLWNVU0FwR3V3cWFKUHF3dzlxUQ?oc=5",
    "fuente": "www.boyacadigital.com",
@@ -415,13 +422,6 @@
    "tema": "arandano"
   },
   {
-   "titulo": "Comenzó Nación Berries: Colombia reúne a la industria latinoamericana de los berries y frutas exóticas",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQY3V1akhMVVV2SFZ0SkJ1VVotS01fVUp1RmU0SGM2WkZLcG1OTldieVlPLUlpZFpWbS1TWm03WmVaem1lWGttX1JRRjJUR1V3VHhNdVJ4TjBhMUU5T09qOW82NXNJQ3Q5Zk82MXdYcHlGUk50dkpNRWR4VklVMlk3TnNmeFBhUk8tQzBiakY2dGJhNGJmLWZLaEhxY1lpbkVaeHoxQ2pUa090eTJkeFVMbTQ3Y0M4ZmN2T0NIblRCZnlMaC0tcUdISTlRZFAxUC1JUnRVWWMxQUxJdk56bFNleEc3SXF5NDNOWXB3MTljcUhSdlZMcWc?oc=5",
-   "fuente": "Diario Frutícola",
-   "fecha": "2026-05-20T07:00:00.000Z",
-   "tema": "arandano"
-  },
-  {
    "titulo": "Arándano colombiano entra en fase de expansión y apuesta exportadora",
    "link": "https://www.portalfruticola.com/noticias/2026/04/21/arandano-colombia-2026/",
    "fuente": "Portal Frutícola",
@@ -485,5 +485,5 @@
    "tema": "agroventure"
   }
  ],
- "actualizado": "2026-12-18T10:15:08.741Z"
+ "actualizado": "2026-12-18T16:25:12.414Z"
 }
